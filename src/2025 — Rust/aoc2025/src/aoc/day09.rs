@@ -35,7 +35,7 @@ pub fn part2() {
     // Thanks to that I can work with it as with 2D array; in this array I check if the rectangle is red/green tiles only.
     // Then I use original input to determine the largest area.
 
-    /* THIS SOLUTION IS SLOPPY */
+    /* THIS SOLUTION IS JANKY */
 
     // Lower means faster, however:
     // * 1 does not work for example, have to use 2
