@@ -1,4 +1,5 @@
-# pycharm: ignore[calling-non-callable]
+# PyCharm: ignore[calling-non-callable]
+# type: ignore[unreachable-code]
 import pathlib
 
 import ultraimport
